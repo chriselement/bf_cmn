@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<bayFedRates retrievedAt="2027-01-01T10:00:08.165Z">
+<bayFedRates retrievedAt="2027-01-02T10:00:08.398Z">
   <rateGroups count="25">
     <rateGroup index="0">
       <title>Autos</title>
-      <ratesEffective>06/01/2026</ratesEffective>
+      <ratesEffective>01/01/2027</ratesEffective>
       <columns>
         <column index="0"></column>
         <column index="1">Up to 48 months</column>
@@ -14,42 +14,42 @@
       <rows>
         <row index="0">
           <value index="0">750+</value>
-          <value index="1">5.24%</value>
-          <value index="2">5.49%</value>
-          <value index="3">5.99%</value>
-          <value index="4">6.24%</value>
-        </row>
-        <row index="1">
-          <value index="0">700-749</value>
           <value index="1">5.74%</value>
           <value index="2">5.99%</value>
           <value index="3">6.49%</value>
           <value index="4">6.74%</value>
         </row>
+        <row index="1">
+          <value index="0">700-749</value>
+          <value index="1">6.24%</value>
+          <value index="2">6.49%</value>
+          <value index="3">6.99%</value>
+          <value index="4">7.24%</value>
+        </row>
         <row index="2">
           <value index="0">650-699</value>
-          <value index="1">6.49%</value>
-          <value index="2">6.74%</value>
-          <value index="3">7.24%</value>
-          <value index="4">7.49%</value>
+          <value index="1">6.99%</value>
+          <value index="2">7.24%</value>
+          <value index="3">7.74%</value>
+          <value index="4">7.99%</value>
         </row>
         <row index="3">
           <value index="0">610-649</value>
-          <value index="1">7.99%</value>
-          <value index="2">8.24%</value>
-          <value index="3">8.74%</value>
-          <value index="4">8.99%</value>
+          <value index="1">8.49%</value>
+          <value index="2">8.74%</value>
+          <value index="3">9.24%</value>
+          <value index="4">9.49%</value>
         </row>
         <row index="4">
           <value index="0">&lt;610</value>
-          <value index="1">9.49%</value>
-          <value index="2">9.74%</value>
-          <value index="3">10.24%</value>
+          <value index="1">9.99%</value>
+          <value index="2">10.24%</value>
+          <value index="3">10.74%</value>
           <value index="4"></value>
         </row>
       </rows>
-      <disclosure symbol="*">Minimum Loan Amount: $5,000. Maximum Loan Amounts: New $70,000; Used $50,000. These APRs assume purchase of an auto under 5 calendar years. Your final APR may be higher depending upon the auto being financed. 72 month term is only available on financing of $15,000 or more. **84 month term is only available on financing of $20,000 or more.</disclosure>
-      <paymentExample>Payment example: Loan amount of $12,000 at 5.24% APR for 48 months would have monthly payments of $277.67.</paymentExample>
+      <disclosure symbol="*">Minimum Loan Amount: $5,000. Maximum Loan Amounts: New $70,000; Used $50,000. These APRs assume purchase of an auto under 5 calendar years. Your final APR may be higher depending upon the auto being financed. *72 month term is only available on financing of $15,000 or more. **84 month term is only available on financing of $20,000 or more.</disclosure>
+      <paymentExample>Payment example: Loan amount of $12,000 at 5.74% APR for 48 months would have monthly payments of $280.34.</paymentExample>
     </rateGroup>
     <rateGroup index="1">
       <title>BayBusiness Plus Checking</title>
